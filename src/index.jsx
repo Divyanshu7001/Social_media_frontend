@@ -1,0 +1,15 @@
+// src/main.jsx or index.jsx
+import React from "react";
+
+import ReactDOM from "react-dom/client";
+
+import ContextProvider from "@/context/ContextProvider.jsx";
+
+import App from "./App.jsx";
+import "./components/style/styles.css";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <ContextProvider>
+    <App />
+  </ContextProvider>
+);
